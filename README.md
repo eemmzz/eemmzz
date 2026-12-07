@@ -44,11 +44,17 @@ If you want to chat with me you can reach me on [Linkedin](https://www.linkedin.
 ![Sensory THF](https://img.shields.io/badge/Sensory%20TrulyHandsfree-%23233E99)
 [![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=github-actions&logoColor=white)](#)
 ![Jenkins](https://img.shields.io/badge/-Jenkins-D24939?logo=jenkins&logoColor=white)
-![Sensory TNL](https://img.shields.io/badge/Sensory%20TrulyNatural-%23233E99)
 ![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-%23001E36)
 
+## AI Gateway
+
+Connecting customer AI solutions to retail workers over VoCoVo headsets
+
+![https://www.vocovo.com/en-GB/solutions/fully-connected-store/vocovo-ai-gateway](https://www.vocovo.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fgyc0ctgg%2Fproduction%2F0f79d09c0aba7445ba2586c0e32bb677b290ad66-5946x5132.png%3Fw%3D2200%26h%3D1650%26fit%3Dmax%26auto%3Dformat%26rect%3D0%2C336%2C5946%2C4460&w=768&q=95)
 
 ## Audio Forecasts
+
+Generating 12,000 unique audio bulletins daily per post code area for weather app user personalisation 
 
 https://github.com/eemmzz/eemmzz/assets/6473657/f2ff4880-4c15-4035-aee4-8ae938f75a79
 
