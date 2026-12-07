@@ -48,9 +48,9 @@ If you want to chat with me you can reach me on [Linkedin](https://www.linkedin.
 
 ## AI Gateway
 
-Connecting customer AI solutions to retail workers over VoCoVo headsets
+Connecting customer AI solutions to retail workers over VoCoVo headsets [VoCoVo AI Gateway](https://www.vocovo.com/en-GB/solutions/fully-connected-store/vocovo-ai-gateway)
 
-![https://www.vocovo.com/en-GB/solutions/fully-connected-store/vocovo-ai-gateway](https://www.vocovo.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fgyc0ctgg%2Fproduction%2F0f79d09c0aba7445ba2586c0e32bb677b290ad66-5946x5132.png%3Fw%3D2200%26h%3D1650%26fit%3Dmax%26auto%3Dformat%26rect%3D0%2C336%2C5946%2C4460&w=768&q=95)
+![](https://www.vocovo.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fgyc0ctgg%2Fproduction%2F0f79d09c0aba7445ba2586c0e32bb677b290ad66-5946x5132.png%3Fw%3D2200%26h%3D1650%26fit%3Dmax%26auto%3Dformat%26rect%3D0%2C336%2C5946%2C4460&w=768&q=95)
 
 ## Audio Forecasts
 
