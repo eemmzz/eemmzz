@@ -1,11 +1,17 @@
 # Hey! 👋
 
-I'm a Software Engineering Team Lead at [Vocovo](https://www.vocovo.com/) working in their Voice team (as of Oct 23). My other GitHub account can be seen here: [emma-voco](https://github.com/emma-voco).
+I'm a Principal Software Engineering at [Vocovo](https://www.vocovo.com/).
 
-Previously I was at the BBC and worked in BBC News on:
-* News on Smart Speaker products 🔈
-* Text-to-speech Weather forecasts 🌤️
-* Maintaining the BBC's custom neural voice 🗣️
+Currently I work on:
+* Designing and implementing SIP integrations between our on-prem environment and our DECT hardware
+* Developing on-edge STT/TTS solutions including name recognition and wideband codec management
+
+Previously I was a tech lead at the BBC and worked on:
+* Postcasts and AoD Smart Speaker products
+* News on Smart Speaker products
+* Text-to-speech Weather forecasts
+* Maintaining the BBC's custom neural voice
+* BBC homepage, BBC Food and Education pages
 
 If you want to chat with me you can reach me on [Linkedin](https://www.linkedin.com/in/emmamaloney/).
 
