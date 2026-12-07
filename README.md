@@ -1,6 +1,6 @@
 # Hey! 👋
 
-I'm a Principal Software Engineering at [Vocovo](https://www.vocovo.com/).
+I'm a Principal Software Engineering at [VoCoVo](https://www.vocovo.com/).
 
 Currently I work on:
 * Designing and implementing SIP integrations between our on-prem environment and our DECT hardware
@@ -54,7 +54,7 @@ Connecting customer AI solutions to retail workers over VoCoVo headsets [VoCoVo 
 
 ## Audio Forecasts
 
-Generating 12,000 unique audio bulletins daily per post code area for weather app user personalisation 
+Generating 12,000 unique audio bulletins daily per post code area for weather app personalisation 
 
 https://github.com/eemmzz/eemmzz/assets/6473657/f2ff4880-4c15-4035-aee4-8ae938f75a79
 
