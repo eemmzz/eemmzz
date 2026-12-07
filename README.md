@@ -1,6 +1,6 @@
 # Hey! 👋
 
-I'm a Principal Software Engineering at [VoCoVo](https://www.vocovo.com/).
+I'm a Principal Software Engineer at [VoCoVo](https://www.vocovo.com/).
 
 Currently I work on:
 * Designing and implementing SIP integrations between our on-prem environment and our DECT hardware
@@ -23,6 +23,7 @@ If you want to chat with me you can reach me on [Linkedin](https://www.linkedin.
 ![TypeScript](https://img.shields.io/badge/-Typescript-3178C6?logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-Javascript-c2ad07?logo=javascript&logoColor=white)
 ![Jest](https://img.shields.io/badge/-Jest-C21325?logo=jest&logoColor=white)
+![Asterisk](https://img.shields.io/badge/Asterisk-%23D7D9DB?style=flat&logo=Asterisk)
 [![Selenium](https://img.shields.io/badge/Selenium-43B02A?logo=selenium&logoColor=fff)](#)
 ![JQuery](https://img.shields.io/badge/-JQuery-0769AD?logo=jquery&logoColor=white)
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white)
